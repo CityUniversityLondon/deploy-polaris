@@ -1040,7 +1040,7 @@ readers do not read off random characters that represent icons */
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa6/fa-brands-400.woff2?v=b0d3b0a0") format("woff2"), url("../fonts/fa6/fa-brands-400.ttf?v=b0d3b0a0") format("truetype"); }
+  src: url("../fonts/fa6/fa-brands-400.woff2?v=23322184") format("woff2"), url("../fonts/fa6/fa-brands-400.ttf?v=23322184") format("truetype"); }
 
 .fab,
 .fa-brands {
@@ -1090,7 +1090,7 @@ readers do not read off random characters that represent icons */
   font-style: normal;
   font-weight: 900;
   font-display: block;
-  src: url("../fonts/fa6/fa-solid-900.woff2?v=b0d3b0a0") format("woff2"), url("../fonts/fa6/fa-solid-900.ttf?v=b0d3b0a0") format("truetype"); }
+  src: url("../fonts/fa6/fa-solid-900.woff2?v=23322184") format("woff2"), url("../fonts/fa6/fa-solid-900.ttf?v=23322184") format("truetype"); }
 
 .fas,
 .fa-solid {
@@ -1110,7 +1110,7 @@ readers do not read off random characters that represent icons */
   font-style: normal;
   font-weight: 400;
   font-display: block;
-  src: url("../fonts/fa6/fa-regular-400.woff2?v=b0d3b0a0") format("woff2"), url("../fonts/fa6/fa-regular-400.ttf?v=b0d3b0a0") format("truetype"); }
+  src: url("../fonts/fa6/fa-regular-400.woff2?v=23322184") format("woff2"), url("../fonts/fa6/fa-regular-400.ttf?v=23322184") format("truetype"); }
 
 .far,
 .fa-regular {
@@ -1161,8 +1161,8 @@ readers do not read off random characters that represent icons */
 
 @font-face {
   font-family: 'iconfont';
-  src: url("../fonts/iconfont/iconfont.eot?v=b0d3b0a0");
-  src: url("../fonts/iconfont/iconfont.eot?#iefix") format("eot"), url("../fonts/iconfont/iconfont.woff2?v=b0d3b0a0") format("woff2"), url("../fonts/iconfont/iconfont.woff?v=b0d3b0a0") format("woff"), url("../fonts/iconfont/iconfont.ttf?v=b0d3b0a0") format("truetype"), url("../fonts/iconfont/iconfont.svg#iconfont") format("svg"); }
+  src: url("../fonts/iconfont/iconfont.eot?v=23322184");
+  src: url("../fonts/iconfont/iconfont.eot?#iefix") format("eot"), url("../fonts/iconfont/iconfont.woff2?v=23322184") format("woff2"), url("../fonts/iconfont/iconfont.woff?v=23322184") format("woff"), url("../fonts/iconfont/iconfont.ttf?v=23322184") format("truetype"), url("../fonts/iconfont/iconfont.svg#iconfont") format("svg"); }
 
 .icon-angle-right, .icon-arrow-left, .icon-arrow-right, .icon-back-to-top, .icon-calendar-check, .icon-close, .icon-facebook, .icon-instagram, .icon-linkedin, .icon-menu, .icon-minus, .icon-plus, .icon-search, .icon-share, .icon-twitter, .icon-weibo, .icon-youtube {
   vertical-align: baseline; }
@@ -31883,6 +31883,22 @@ html {
           font-feature-settings: 'ss01' 0, 'lnum' 1, 'onum' 0, 'pnum' 1, 'tnum' 0, 'liga' 1; }
       .ksp-figures-v23.ksp-figures-v23--numbers .ksp-figures-v23__list__item__value .ksp-figures-v23__list__item__value__unit {
         font-size: 2.0736rem; }
+
+.courses-v23__careers__ksp--logs-bottom img {
+  width: auto;
+  height: 4rem;
+  margin-right: 1rem; }
+
+.courses-v23__careers__ksp--logos-bottom__logos {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-bottom: 1.5rem; }
+  .courses-v23__careers__ksp--logos-bottom__logos img {
+    width: auto;
+    height: 4rem;
+    margin-right: 1rem; }
 
 .mba-courses-v23 .courses-v23__careers__ksp__widget .ksp-figures-v23--graphs,
 .pg-courses-v23 .courses-v23__careers__ksp__widget .ksp-figures-v23--graphs, .ug-courses-v23 .courses-v23__careers__ksp__widget .ksp-figures-v23--graphs {
